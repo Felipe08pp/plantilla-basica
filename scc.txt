@@ -1,0 +1,113 @@
+
+    .flex-container {
+    display: flex; /* Activa el modo Flexbox */
+    justify-content: center; /* Espacia uniformemente los elementos */
+    align-items: center; /* Centra los elementos verticalmente */
+    flex-wrap: wrap; /* Permite que los elementos se ajusten a varias líneas */
+    gap: 1px; /* Espaciado entre los elementos */
+    padding: 20px; /* Espaciado interno del contenedor */
+    background-color: #ffffff; /* Fondo gris claro */
+    border-radius: 50px; /* Bordes redondeados */
+    flex-direction: column;
+    }
+
+.contenedor{
+    display:flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.texto{
+    padding: 50px;
+    color:#78a658;
+    background-color: #F2EAC2;
+    flex-direction: horizontal;
+}
+
+.imagen{
+    padding: 50px;
+    color:#78a658;
+    background-color: #F2EAC2;
+    flex-direction: horizontal;
+    gap: 1px;
+}
+
+.texto1{
+   padding: 50px;
+    color:#78a658;
+    background-color: #F2EAC2;  
+}
+
+.versiones {
+    padding: 50px;
+    color:#78a658;
+    background-color: #F2EAC2;
+}
+
+.imagen1 {
+    
+    padding: 50px;
+    color:#78a658;
+    background-color: #F2EAC2; 
+}
+
+.imagen2 {
+    padding: 50px;
+    color:#78a658;
+    background-color: #F2EAC2; 
+}
+
+.imagen3 {
+    padding: 50px;
+    color:#78a658;
+    background-color: #F2EAC2; 
+}
+
+.imagen4 {
+    padding: 50px;
+    color:#78a658;
+    background-color: #F2EAC2; 
+}
+
+.imagen5 {
+    padding: 50px;
+    color:#78a658;
+    background-color: #F2EAC2; 
+}
+
+.imagen6 {
+    padding: 50px;
+    color:#78a658;
+    background-color: #F2EAC2; 
+}
+
+.imagen7 {
+    padding: 50px;
+    color:#78a658;
+    background-color: #F2EAC2; 
+}
+
+.imagen8 {
+    padding: 50px;
+    color:#78a658;
+    background-color: #F2EAC2;   
+}
+
+ .flex-container {
+    display: flex; /* Activa el modo Flexbox */
+    justify-content: center; /* Espacia uniformemente los elementos */
+    align-items: center; /* Centra los elementos verticalmente */
+    flex-wrap: wrap; /* Permite que los elementos se ajusten a varias líneas */
+    gap: 1px; /* Espaciado entre los elementos */
+    padding: 20px; /* Espaciado interno del contenedor */
+    background-color: #ffffff; /* Fondo gris claro */
+    border-radius: 50px; /* Bordes redondeados */
+    flex-direction: column;
+    }
+   .fila1 {
+    display: flex; /* Activa el modo Flexbox */
+    justify-content: center; /* Espacia uniformemente los elementos */
+    align-items: center; /* Centra los elementos verticalmente */
+    flex-direction: horizontal;
+    gap: 1px;
+    }

@@ -1,0 +1,55 @@
+
+/* Contenedor Flexbox */
+
+    .flex-container {
+    display: flex; /* Activa el modo Flexbox */
+    flex-wrap: wrap; /* Permite que los elementos se ajusten a varias líneas */
+    justify-content: center;
+    flex-direction: column;
+    gap:50px; /* Espaciado entre los elementos */
+    background-color: #F20530;
+    padding: 50px;
+    }
+
+    .subcontenedor {
+    display: flex; /* Activa el modo Flexbox */
+    flex-wrap: wrap; /* Permite que los elementos se ajusten a varias líneas */
+    justify-content: center;
+    align-items: center;
+    background-color: #F2F2F2;
+    gap:50px;
+    color: #0367A6;
+    }
+
+
+/* Elementos Flexbox */
+.item1 {
+    background-color: #007acc; /* Fondo azul intermedio */
+    gap:10px;
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.5em; /* Reduce el tamaño del título en tablets y pantallas medianas. */
+    }
+
+    header nav ul {
+        flex-direction: column; /* Apila los enlaces del menú verticalmente en lugar de en una fila. */
+        gap: 10px; /* Disminuye el espacio entre enlaces para ajustarse mejor al tamaño de pantalla. */
+    }
+
+    section h2 {
+        font-size: 2em; /* Reduce ligeramente el tamaño de los títulos en secciones para mejor legibilidad. */
+        margin-top: 20px;
+    }
+
+    .subcontenedor {
+    text-align: center; /* Centra el texto. */
+    padding: 20px; /* Espaciado interno. */
+    background-color: #F2F2F2; /* Fondo semitransparente. */
+    /*position: relative; /* Permite posicionarlo según el flujo normal del documento. */
+    /*color: #f30303; /* Texto blanco. */
+    font-size: 0.9em; /* Texto más pequeño para el pie. */ 
+    gap: 10px;
+    }
+}
